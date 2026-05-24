@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="An awsome personal portfolio template." />
+        <title>Nayne Sotradar</title>
+        <link rel="shortcut icon" type="image/x-icon" href="resources/img/favicon.png" />
+        <link rel="stylesheet" href="vendors/css/uikit.min.css" />
+        <link rel="stylesheet" href="vendors/css/normalize.css" />
+        <link href="https://cdn.lineicons.com/2.0/LineIcons.css" rel="stylesheet" />
+        <link rel="stylesheet" href="vendors/css/animate.css" />
+        <link rel="stylesheet" href="resources/css/style.css" />
+        <link rel="stylesheet" href="resources/css/responsive.css" />
+    </head>
+    <body>
+        <header id="hero">
+            <nav class="clearfix" style="z-index: 9999;" data-uk-sticky="top: 300; bottom: #animation">
+                <div class="row">
+                    <div class="logo"><img src="resources/img/logo.jpg" alt="Paul Lapkin" /></div>
+                    <div class="menu-icon">
+                        <a onclick="openMenu()"> <ion-icon name="menu-outline"></ion-icon> </a>
+                    </div>
+                </div>
+            </nav>
+            <div class="menu-container" id="navbar">
+                <div class="close-btn">
+                    <a onclick="closeMenu()"> <i class="lni lni-close"></i> </a>
+                </div>
+                <div class="menu-item">
+                    <ul>
+                        <li><a href="#hero" onclick="closeMenu()">home</a></li>
+                        <li><a href="#about" onclick="closeMenu()">about</a></li>
+                        <li><a href="#work" onclick="closeMenu()">Portfolio</a></li>
+                        <li><a href="#faq" onclick="closeMenu()">Faq</a></li>
+                        <li><a href="#tml" onclick="closeMenu()">testimonial</a></li>
+                        <li><a href="#contact" onclick="closeMenu()">contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="hero-text-box">
+                <div class="row" data-uk-scrollspy="cls: uk-animation-scale-up; repeat: true">
+                    <h1>Nayne Sotradar</h1>
+                    <span>Web designer & IT Technician.</span>
+                </div>
+            </div>
+            <div class="next-section">
+                <div class="row">
+                    <a href="#about"> <ion-icon name="chevron-down-circle-outline"></ion-icon> </a>
+                </div>
+            </div>
+        </header>
+        <section id="about">
+            <div class="row">
+                <div class="about-container">
+                    <div class="grid-about-item"><img src="resources/img/n3.jpg" alt="Paul" class="paul wowswing"  /></div>
+                    <div class="grid-about-item">
+                        <h4>Hi, i'm Nayne Sotradar, Here is my some information.</h4>
+                        <p class="about-description">
+                            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. <br />
+							Ut wisi enim ad minim veniam, quis nostrud exerci tation
+                            ullamcorper suscipit lobortis nisl ut aliquipex ea commodo consequat. <br />
+                            <br />
+                            Duis autem vel eum iriure dolorin hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum
+                            zzril delenit augue duis dolore.
+                        </p>
+                        <a href="#" class="btn btn-full">See more information!</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+		<section id="work">
+            <div class="row">
+                <div class="section-title">
+                    <h2>My Works Project</h2>
+                    <span>Hi, i'm Nayne Sotradar, From Bangladesh.</span>
+                </div>
+                <div class="work-filter">
+                    <ul>
+                        <li data-filter="all">All</li>
+                        <li data-filter=".wd">Portfolio</li>
+                        <li data-filter=".webd">Web Portfolio</li>
+                    </ul>
+                </div>
+                <div class="work-grid">
+                    <div class="work-grid-item mix wd" data-uk-lightbox>
+                        <a href="resources/img/lw1.jpg"> <img src="resources/img/9.jpg" alt="Portfolio" /> </a>
+                    </div>
+                    <div class="work-grid-item mix wd"></div>
+                    <div class="work-grid-item mix webd"></div>
+                    <div class="work-grid-item mix wd"></div>
+                    <div class="work-grid-item mix webd"></div>
+                    <div class="work-grid-item mix webd"></div>
+                    <div class="work-grid-item mix wd"></div>
+                </div>
+            </div>
+        </section>
+        <!-- some work start-->
+        <section id="sample_work">
+         <div class="row">
+            <div class="some_grid">
+                <div class="some_grid_item">
+                  <img src="resources/css/img/1.jpg" alt="this is image">
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex tempore, laboriosam ipsum dolorum ea odit!</p>
+                  <button class="btn btn-full b1">continue</button>
+                </div>
+                <div class="some_grid_item">
+                    <img src="resources/img/9.jpg" alt="this is image">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex tempore, laboriosam ipsum dolorum ea odit!</p>
+                    <button class="btn btn-full b1">continue</button>
+                  </div>
+                  <div class="some_grid_item">
+                    <img src="resources/css/img/2.jpg" alt="this is image">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex tempore, laboriosam ipsum dolorum ea odit!</p>
+                    <button class="btn btn-full b1">continue</button>
+                  </div>
+                  <div class="some_grid_item">
+                    <img src="resources/css/img/1.jpg" alt="this is image">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex tempore, laboriosam ipsum dolorum ea odit!</p>
+                    <button class="btn btn-full b1">continue</button>
+                  </div>
+              </div>
+         </div>
+
+        </section>
+
+      <!-- some work end-->
+
+      <!-- accordian section -->
+      <section id="accordion faq">
+        <div class="row">
+            <h2 id="faq">FAQ</h2>
+            <ul uk-accordion>
+                <li class="uk-open">
+                    <a class="uk-accordion-title" href="#"><h4>Are you professional web-designer ?</h4></a>
+                    <div class="uk-accordion-content">
+                        <p><b>Yes </b>i'm profesional web-designer. my email: <b>naynesotradar6031@gmail.com</b> .If you need any help contact with me! <br>I'm always here i'm ready for give you best service. </p>
+                    </div>
+                </li>
+                <li>
+                    <a class="uk-accordion-title" href="#"><h4>You have any project for check your skill ?</h4></a>
+                    <div class="uk-accordion-content">
+                        <p>Ucitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor reprehenderit.Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.t enim ad minim veniam, quis nostrud exer Duis aute irure dolor reprehenderit</p>
+                    </div>
+                </li>
+                <li>
+                    <a class="uk-accordion-title" href="#"><h4>How i will contact with you ?</h4></a>
+                    <div class="uk-accordion-content">
+                        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat proident.Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. <b>Duis aute irure dolor reprehenderit</b>.Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor reprehenderit.</p>
+                    </div>
+                </li>
+                <li>
+                    <a class="uk-accordion-title" href="#"><h4>Are you avilable out of marketplace ?</h4></a>
+                    <div class="uk-accordion-content">
+                        <p>Duis aute irure dolor <b>in reprehenderit in voluptate velit</b> esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat proident.Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor reprehenderit.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+      </section>
+     
+      <!-- accordian end -->
+        <section id="exp">
+            <div class="row">
+                <div class="exp-grid">
+                    <div class="exp-grid-item">
+                        <h3>Skills</h3>
+                        <div class="job">
+                            <h4>WEB-DESIGNER ( profesional )</h4>
+                            <span id="span">November 2010 - Like this</span>
+                            <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, <b>sed diam nonummy nibh euismod tincidunt ut laoreet</b> dolore magna aliquam erat volutpat.sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.</p>
+                        </div>
+                        <hr />
+                        <div class="job">
+                            <h4>WEB-DEVELOPER ( profesional )</h4>
+                            <span>November 2010 - Like this</span>
+                            <p><b>Lorem ipsum dolor sit amet,</b> consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.</p>
+                            <button class="btn btn-full b2">Continue..</button>
+                            <hr>
+                        </div>
+                    </div>
+                    <div class="exp-grid-item">
+                        <h3>Skills</h3>
+                        <div class="job">
+                            <h4>WEB-DESIGNER ( profesional )</h4>
+                            <span>OCT 2013 - june 2014</span>
+                            <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.</p>
+                        </div>
+                        <hr />
+                        <div class="job">
+                            <h4>WEB-DEVELOPER ( profesional )</h4>
+                            <span>OCT 2013 - june 2014</span>
+                            <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.sed diam nonummy nibh euismod <b>tincidunt ut laoreet dolore magna aliquam erat volutpat.</b></p>
+                            <button class="btn btn-full">Continue..</button>
+                            <hr>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="tml">
+            <div class="row">
+                <div class="tml-grid">
+                    <div class="tml-grid-item">
+                        <div class="quote"><img src="resources/img/quote.png" alt="Quote" /></div>
+                        <p>
+                            Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation
+                            ullamcorper suscipit lobortis nisl ut aliquipex ea commodo consequat<b id="blue"> .Ut wisi enim ad minim veniam, quis nostrud exerci tation
+                            ullamcorper suscipit lobortis</b> nisl ut aliquipex ea commodo consequat.
+                        </p>
+                        <h4>Fisherr koronsics</h4>
+                        <span class="role">Physician and, Geologist person</span><br>
+                        <button class="btn btn-full b22">Read more...</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <div class="row">
+                <div class="contact-grid">
+                    <div class="contact-grid-item">
+                        <h3>Leave a message</h3>
+                        <div class="contact-form">
+                            <form action="#" method="POST">
+                                <input type="text" placeholder="Enter your Name *" required name="name" /> <input type="email" placeholder="Enter your Email *" required name="email" /> <input type="text" placeholder="Subject *" required name="subject" />
+                                <textarea placeholder="Write a Message *" name="message"></textarea>
+                                <div class="submit-btn"><input type="submit" value="Send Me!" class="btn btn-full" /></div>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="contact-grid-item nested-contact-grid">
+                        <div class="nested-contact-grid-item">
+                            <h3>Address</h3>
+                            <p>email: naynesotradar6031@gmail.com</p>
+                        </div>
+                        <div class="nested-contact-grid-item">
+                            <h3>Address</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sed accusamus, voluptatem placeat possimus  .</p>
+                        </div>
+                        <div class="nested-contact-grid-item">
+                            <h3>Address</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sed accusamus.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer id="footer">
+            <div class="row">
+                <div class="social-list">
+                    <ul>
+                        <li>
+                            <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                        </li>
+                        <li>
+                            <a href="#"><ion-icon name="logo-linkedin"></ion-icon></a>
+                        </li>
+                        <li>
+                            <a href="#"><ion-icon name="logo-dribbble"></ion-icon></a>
+                        </li>
+                        <li>
+                            <a href="#"><ion-icon name="logo-youtube"></ion-icon></a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="copyright">
+                    <p>Copyright: <a href="#">NAYNE SOTRADAR</a> | All Rights Reserved. 2023</p>
+                    <p>email: naynesotradar6031@gmail.com</p>
+                </div>
+                <div class="top"><a href="#" data-uk-totop data-uk-scroll></a></div>
+            </div>
+        </footer>
+        <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+        <script src="vendors/js/uikit.min.js"></script>
+        <script src="vendors/js/uikit-icons.min.js"></script>
+        <script src="vendors/js/modernizr-3.11.2.min.js"></script>
+        <script src="https://unpkg.com/ionicons@5.2.3/dist/ionicons.js"></script>
+        <script src="vendors/js/particles.min.js"></script>
+        <script src="vendors/js/app.js"></script>
+        <script src="vendors/js/mixitup.min.js"></script>
+        <script src="vendors/js/wow.min.js"></script>
+        <script src="resources/js/script.js"></script>
+    </body>
+</html>
